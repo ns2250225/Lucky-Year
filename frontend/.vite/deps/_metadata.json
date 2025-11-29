@@ -1,0 +1,46 @@
+{
+  "hash": "c8f4f929",
+  "configHash": "4693d9ae",
+  "lockfileHash": "a0a01289",
+  "browserHash": "9f3a049b",
+  "optimized": {
+    "vue": {
+      "src": "../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "87ebed49",
+      "needsInterop": false
+    },
+    "pinia": {
+      "src": "../../node_modules/pinia/dist/pinia.mjs",
+      "file": "pinia.js",
+      "fileHash": "fd8c15dd",
+      "needsInterop": false
+    },
+    "element-plus": {
+      "src": "../../node_modules/element-plus/es/index.mjs",
+      "file": "element-plus.js",
+      "fileHash": "8a002c1b",
+      "needsInterop": false
+    },
+    "@element-plus/icons-vue": {
+      "src": "../../node_modules/@element-plus/icons-vue/dist/index.js",
+      "file": "@element-plus_icons-vue.js",
+      "fileHash": "8efc97ae",
+      "needsInterop": false
+    },
+    "vue-router": {
+      "src": "../../node_modules/vue-router/dist/vue-router.mjs",
+      "file": "vue-router.js",
+      "fileHash": "88cd7a28",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-EBQWVAQ2": {
+      "file": "chunk-EBQWVAQ2.js"
+    },
+    "chunk-FM4YPVH7": {
+      "file": "chunk-FM4YPVH7.js"
+    }
+  }
+}
