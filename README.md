@@ -66,7 +66,8 @@ npm install
 ```bash
 npm run dev
 ```
-访问 http://localhost:5173 即可预览。
+管理界面访问： http://localhost:5173 即可预览。
+大屏界面访问： http://localhost:5173/bigscreen 即可预览
 
 ### 构建生产版本
 
